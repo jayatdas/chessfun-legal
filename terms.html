@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChessFun Terms &amp; Conditions</title>
+  <meta name="description" content="ChessFun Terms and Conditions for the offline-first chess app: acceptance, personal license, local storage responsibility, open-source attribution, and disclaimers.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f1e7;
+      --surface: #fffcf5;
+      --text: #24231e;
+      --muted: #5e5b52;
+      --accent: #2f6b39;
+      --accent-soft: #dde8da;
+      --border: #d5ccba;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171814;
+        --surface: #1f211c;
+        --text: #f1ebdd;
+        --muted: #c3bdaf;
+        --accent: #a7c4a4;
+        --accent-soft: #344a37;
+        --border: #4a4d43;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    nav.legal-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 14px;
+      margin-bottom: 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    nav.legal-nav a {
+      color: var(--accent);
+      font-weight: 650;
+      text-decoration: none;
+    }
+    nav.legal-nav a:hover, nav.legal-nav a:focus-visible {
+      text-decoration: underline;
+      outline: none;
+    }
+    nav.legal-nav .current {
+      color: var(--muted);
+      font-weight: 500;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 22px;
+    }
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.7rem, 5vw, 2.25rem);
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 30px 0 8px;
+      font-size: 1.18rem;
+      line-height: 1.3;
+    }
+    p, li { color: var(--text); }
+    .meta, .muted { color: var(--muted); font-size: 0.94rem; }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 650;
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-top: 8px;
+      font-size: 0.88rem;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 14px;
+    }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 5px 0; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="legal-nav" aria-label="Legal pages">
+      <a href="./index.html">ChessFun</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <span aria-hidden="true">&middot;</span>
+      <span class="current" aria-current="page">Terms &amp; Conditions</span>
+    </nav>
+
+    <header>
+      <div class="mark" aria-hidden="true">&#9822;</div>
+      <h1>ChessFun Terms &amp; Conditions</h1>
+      <p class="meta">Effective date: December 2026 &middot; App: ChessFun (<code>com.chessfun</code>) &middot; Version 1.0.0</p>
+      <p><span class="pill">Offline-first &middot; Personal license &middot; Local data</span></p>
+    </header>
+
+    <section>
+      <h2>1. Acceptance of Terms</h2>
+      <p>These Terms &amp; Conditions ("Terms") govern your use of the ChessFun mobile application (<code>com.chessfun</code>), including version 1.0.0 and any updates or accompanying materials (the "App"). By downloading, installing, accessing, or using the App, you agree to be bound by these Terms. If you do not agree, do not install or use the App.</p>
+      <p>If you use the App on behalf of an organization, you represent that you have authority to accept these Terms on its behalf.</p>
+    </section>
+
+    <section>
+      <h2>2. License for personal, non-commercial use</h2>
+      <p>Subject to your compliance with these Terms, ChessFun grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the App for personal, non-commercial chess play, puzzles, learning, and study.</p>
+      <p>You may not, except where permitted by applicable law or by the licenses of open-source components:</p>
+      <ul>
+        <li>sell, rent, lease, sublicense, or commercially redistribute the App or any part of it;</li>
+        <li>reverse engineer, decompile, or disassemble the App, or attempt to derive its source code;</li>
+        <li>remove or alter copyright, trademark, or proprietary notices;</li>
+        <li>use the App to develop a competing product, service, or dataset; or</li>
+        <li>use the App in any unlawful, harmful, or abusive manner.</li>
+      </ul>
+      <p>All rights not expressly granted are reserved.</p>
+    </section>
+
+    <section>
+      <h2>3. Local storage and your responsibility</h2>
+      <p>ChessFun is an offline-first app. Your username, Career Elo, saved games, move history, PGN imports/exports, lesson progress, puzzle progress, settings, and cached Game Review reports are stored locally on your device in app-private Room and DataStore storage (and internal JSON cache files). We do not receive or back up this data on any server.</p>
+      <ul>
+        <li>You are responsible for maintaining your device and any backups you require.</li>
+        <li>Clearing the App's storage, uninstalling the App, resetting or losing your device, or changing app builds may delete local data. Local data is not recoverable from us.</li>
+        <li>PGN files you import or export are your responsibility; verify they do not contain confidential information before sharing them.</li>
+        <li>Because the App does not require an account or transmit data, we cannot restore your username, Career Elo, saved games, or preferences.</li>
+      </ul>
+      <p>Our collection and use of information are described in the <a href="./privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>4. Chess rules, ratings, and informational content</h2>
+      <p>ChessFun uses open-source chess rules libraries to validate legal moves and positions. Lessons, puzzles, opening names (ECO), endgame drills, Elo Rating Calculator outputs, Game Review evaluations, and Career Elo values are provided for general chess practice and educational purposes only. Ratings and evaluations are estimates and may vary by engine depth, device performance, and game data. They are not official FIDE ratings, financial advice, or guarantees of chess improvement.</p>
+    </section>
+
+    <section>
+      <h2>5. Third-party and open-source attribution</h2>
+      <p>ChessFun is built with open-source software and is grateful to its contributors. Components include:</p>
+      <ul>
+        <li><strong>chesslib</strong> (Apache License 2.0) — chess move generation, legality validation, and position state.</li>
+        <li><strong>Apache Commons Lang</strong> (Apache License 2.0) — utility helpers.</li>
+        <li><strong>Kotlin, Jetpack Compose, AndroidX, Room, DataStore, Navigation, and WorkManager</strong> (Apache License 2.0 and/or their respective open-source licenses) — app framework, UI, local persistence, and reminders.</li>
+      </ul>
+      <p>Third-party components remain governed by their own licenses and notices, including the notices available in the App's About / Open-source licenses screen and in any distribution notices. Nothing in these Terms limits rights you may have under those open-source licenses.</p>
+      <p>Engine-enabled debug builds may include the open-source Stockfish chess engine as a separate local process. Stockfish is licensed under GNU GPLv3; Release builds distributed for Google Play exclude Stockfish. Stockfish is a trademark of its respective owners; ChessFun is not affiliated with or endorsed by the Stockfish project.</p>
+    </section>
+
+    <section>
+      <h2>6. Availability, updates, and changes</h2>
+      <p>We may modify, update, suspend, or discontinue the App or any feature at any time. We do not guarantee that any particular feature, puzzle, lesson, rating, or compatibility with a specific device or Android version will remain available. Updates may change the App's behavior or local data formats; reasonable efforts are made to keep Room data migrations non-destructive where applicable.</p>
+    </section>
+
+    <section>
+      <h2>7. Disclaimer of warranties</h2>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, OR UNINTERRUPTED OR ERROR-FREE OPERATION. We do not warrant that the App will meet your requirements, be free of bugs or harmful components, or produce any particular chess rating or learning outcome.</p>
+    </section>
+
+    <section>
+      <h2>8. Limitation of liability</h2>
+      <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL CHESSFUN, ITS DEVELOPERS, OR CONTRIBUTORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA (INCLUDING SAVED GAMES, PGN FILES, USERNAME, CAREER ELO, OR PROGRESS), DEVICE DAMAGE, LOST PROFITS, OR GOODWILL, ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE APP, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. WHERE LIABILITY CANNOT BE EXCLUDED, OUR TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE APP (WHICH IS ZERO FOR FREE DISTRIBUTION). Some jurisdictions do not allow certain exclusions; in those jurisdictions, the exclusions apply to the maximum extent permitted by law.</p>
+    </section>
+
+    <section>
+      <h2>9. Indemnity</h2>
+      <p>To the extent permitted by law, you agree to defend, indemnify, and hold harmless the ChessFun developers and contributors from claims, damages, losses, and expenses arising from your misuse of the App, your violation of these Terms, or your violation of any third-party right.</p>
+    </section>
+
+    <section>
+      <h2>10. Governing terms and severability</h2>
+      <p>These Terms are governed by the laws applicable to the distribution of the App in your jurisdiction, without regard to conflict-of-law principles. If any provision is held unenforceable, the remaining provisions remain in full force. Our failure to enforce a provision is not a waiver. These Terms, together with the Privacy Policy and any open-source licenses, are the entire agreement between you and ChessFun regarding the App.</p>
+    </section>
+
+    <section>
+      <h2>11. Changes to these Terms</h2>
+      <p>We may update these Terms from time to time. The revised version will be posted on this page with an updated effective date. Continued use of the App after changes take effect constitutes acceptance of the revised Terms.</p>
+    </section>
+
+    <section>
+      <h2>12. Contact</h2>
+      <p>Questions about these Terms or ChessFun can be sent to:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@atozserver.com">support@atozserver.com</a></p>
+    </section>
+
+    <nav class="legal-nav" aria-label="Legal pages" style="justify-content:center; margin-top:22px;">
+      <a href="./index.html">ChessFun</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <span aria-hidden="true">&middot;</span>
+      <span class="current">Terms &amp; Conditions</span>
+    </nav>
+
+    <footer>ChessFun &middot; Offline-first chess &middot; Effective December 2026</footer>
+  </main>
+</body>
+</html>
